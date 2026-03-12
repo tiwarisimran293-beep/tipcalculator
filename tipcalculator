@@ -1,0 +1,6 @@
+#tip calculator
+food_amt= float(input('enter the food amount $:'))
+tip_percentage= float(input('enter the tip percentage:'))/100
+total= food_amt+tip_percentage
+print('$'+str(total))
+ 
